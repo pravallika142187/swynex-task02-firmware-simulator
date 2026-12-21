@@ -1,0 +1,4 @@
+T01 | expected=BELOW_THRESHOLD | observed=BELOW_THRESHOLD | PASS
+T02 | expected=MISSING_INPUT | observed=MISSING_INPUT | PASS
+T03 | expected=CONSTRAINT_VIOLATION | observed=CONSTRAINT_VIOLATION | PASS
+All validation cases passed.

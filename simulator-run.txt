@@ -1,0 +1,4 @@
+Simulation complete: 24 records processed
+ABOVE_THRESHOLD: 13
+BELOW_THRESHOLD: 11
+Output: /mnt/data/swynex_task02/output/simulator-output.csv

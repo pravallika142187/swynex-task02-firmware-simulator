@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,BELOW_THRESHOLD,BELOW_THRESHOLD,PASS,T01: BELOW_THRESHOLD – Reading is less than threshold
+T02,Missing or empty input,MISSING_INPUT,MISSING_INPUT,PASS,T02: MISSING_INPUT – Value or threshold is missing
+T03,Constraint violation,CONSTRAINT_VIOLATION,CONSTRAINT_VIOLATION,PASS,T03: CONSTRAINT_VIOLATION – Value and threshold must be non-negative
